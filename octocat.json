@@ -3,9 +3,21 @@
   "name": "ALZ CIDR Planner",
   "tagline": "IP address plans for Azure Landing Zones, without the spreadsheet.",
   "description": "Lay out regions, hubs, VNets and subnets for an Azure Landing Zone and let the planner pack every range into the next free slot. Size subnets by host count, keep on-prem ranges clear, carve blocks up visually, and export the plan straight to infrastructure as code.",
+  "features": [
+    "Plan root ranges, regional /16s, hubs, spokes and subnets, placed automatically",
+    "Size subnets by host count and keep on-prem and partner ranges clear",
+    "Hub & spoke or Virtual WAN, with Azure's subnet rules checked as you go",
+    "Import or compare against what's deployed in Azure, and plan AWS networks too",
+    "Export Bicep, Terraform or Terragrunt, or drive it from the API and MCP server"
+  ],
+  "audience": "Cloud architects and platform teams designing Azure Landing Zone networks",
   "url": "https://aznet.octocat.guru",
   "icon": "🌐",
-  "tags": ["azure", "networking", "cidr"],
+  "tags": [
+    "azure",
+    "networking",
+    "cidr"
+  ],
   "cta": "Plan a network",
   "order": 3
 }
