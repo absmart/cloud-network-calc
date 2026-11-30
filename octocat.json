@@ -1,0 +1,11 @@
+{
+  "$schema": "https://octocat.guru/octocat.schema.json",
+  "name": "ALZ CIDR Planner",
+  "tagline": "IP address plans for Azure Landing Zones, without the spreadsheet.",
+  "description": "Lay out regions, hubs, VNets and subnets for an Azure Landing Zone and let the planner pack every range into the next free slot. Size subnets by host count, keep on-prem ranges clear, carve blocks up visually, and export the plan straight to infrastructure as code.",
+  "url": "https://aznet.octocat.guru",
+  "icon": "🌐",
+  "tags": ["azure", "networking", "cidr"],
+  "cta": "Plan a network",
+  "order": 3
+}
